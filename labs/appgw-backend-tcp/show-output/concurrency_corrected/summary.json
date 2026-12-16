@@ -1,0 +1,354 @@
+{
+  "scenario": "concurrency_corrected",
+  "requests": 48,
+  "statuses": {
+    "200": 48
+  },
+  "distinctBackendConnections": 20,
+  "maximumRequestsOnOneConnection": 5,
+  "executionCount": 0,
+  "duplicateOperations": {},
+  "observedKeepalivePacketsBySource": {
+    "10.216.0.4": 5
+  },
+  "captureCounters": "tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 256 bytes\n2974 packets captured\n2974 packets received by filter\n0 packets dropped by kernel",
+  "requestTimings": [
+    {
+      "status": 200,
+      "elapsed": 0.006,
+      "method": "GET",
+      "target": "/ok?op=c75186b5025145c0adb621f7dc821e83",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.021,
+      "method": "GET",
+      "target": "/ok?op=e120e7d7c4a9450d812b5369e1cc4d4f",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 8.06,
+      "method": "POST",
+      "target": "/slow-read?seconds=8&op=6932f5e1c0814cedaad8194e5b22223b",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 8.064,
+      "method": "GET",
+      "target": "/large?chunks=8192&op=022217cdb67a42aba7cbb954ce7e622d",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 1.008,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=4fea403e9af049f7a94478ce3ed4d9e5",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.008,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=a7b4644458a7454882c23b3e00c826fd",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.006,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=72ddcf4da6cd426e8ea8cb830d03359f",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.008,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=57bd138bf6454c1eab491b71c2d2d551",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.008,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=354e24d75c3e492683b20f42731128e6",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.009,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=fd80d598d26e4f63a4dd75ed80e73468",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.006,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=abf14894886447df96aa118c1053564a",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.01,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=f35a2d85845d4dd8958f272096246478",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.009,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=aec2f695454b4e15b42b4d0657bc02eb",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.025,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=50c03eb6cd284d418a237bbfa1cae962",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=733e7f71387544558665b8e2e34d8099",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=3aeb1818ca0f488893cd211746002903",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=4b4347a3d98043839e3330b48154570c",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.009,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=bc2f6f0681644fa3b2c79f64d6eb4976",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.009,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=65f6438df5ad4e92aea5b327224b8532",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.008,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=c30de30a9b7a4ae0a8aedb0828da02d6",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.006,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=af9071a8dafd40009400e461d4ede92c",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.009,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=3c00954f88e24cd197f2f9e71e827b39",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.01,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=cd176d3646234ffeb50bfa2c694a12dd",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.008,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=716e1d6aa64a415cbe7ee1647dcc838a",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.009,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=51ef0483b35b4d8b8bb67d5ede36993c",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=99e4691f2b8846abaf4d6ab3c8184b24",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=d36a1ad366424f3ea6e253c565cfa546",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=38f3fa99cea4426f8523abaf10881656",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=0f7db378cf0a458a8a74362139eb259b",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.01,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=a94e777afd7f490dba25615fec081877",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=3ab11b3bb6614308b16beecbe80d3cc0",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.011,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=4eecf1e5d265445781f9fcb3d36d7f41",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=c810531c55ba4783a5c9e23a8eb72dbd",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.009,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=4a7202cc5f354c99b373713da3feb7aa",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.009,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=267233ac982a450592be470e00a489ac",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.008,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=7569c6bf45af44aaa4a9b07eeee9f048",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.006,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=8b46d2debb574bc39f8ecb26eb1ef137",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.01,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=78a8c64369b042e4b76311e313cc525d",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=948ab97b06ee4e54a85c7d1d9cf2f176",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.005,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=c4abe008d9cf46f58dfc80baee164f52",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.005,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=ce4dffa57ea54b56888cc97abdd40b44",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.004,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=e3460301d3ff4e34aeca8854bd9801a2",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.005,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=9dffcd5925a1452998feb8adcbb7fefa",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.005,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=d9f1a4eca04e47f1b4db8aae84aeea38",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.008,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=3db88819dae94f0cbed918f7cd9bc265",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 1.007,
+      "method": "GET",
+      "target": "/delay?seconds=1&op=26dbdbb415e04dd7b36156945be2eeb0",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.006,
+      "method": "GET",
+      "target": "/ok?op=b19eaa8d9f024960a204bb9e8eccfbe6",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.03,
+      "method": "GET",
+      "target": "/ok?op=b9d27d49b7564fc184a94d23685f99f4",
+      "port": 8081
+    }
+  ],
+  "idleEvents": []
+}

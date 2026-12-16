@@ -1,0 +1,31 @@
+{
+  "scenario": "public-syn-recycle-corrected",
+  "kind": "syn",
+  "capture": {
+    "captured": 21309,
+    "received": 21309,
+    "dropped": 0
+  },
+  "distinctInitialSynTuples": 2048,
+  "tuplesWithNewIsn": 1808,
+  "secondIsnAfterFirstSynSeconds": {
+    "count": 1808,
+    "minimum": 9.89485216140747,
+    "median": 18.430508494377136,
+    "maximum": 35.639199018478394
+  },
+  "secondIsnAfterLastOldSynSeconds": {
+    "count": 1808,
+    "minimum": 5.810517072677612,
+    "median": 8.171734809875488,
+    "maximum": 28.5033540725708
+  },
+  "secondIsnRelativeToInitialCohortEndSeconds": {
+    "count": 1808,
+    "minimum": -49.84793305397034,
+    "median": -41.32064509391785,
+    "maximum": -25.165405988693237
+  },
+  "backendAccepts": 0,
+  "interpretation": "New ISN distinguishes new attempts; cohort completion is not each tuple's exact release time."
+}

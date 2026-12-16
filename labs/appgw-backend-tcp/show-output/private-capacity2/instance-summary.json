@@ -1,0 +1,29 @@
+{
+  "scenario": "private-capacity2",
+  "accessRows": 136401,
+  "observedInstances": [
+    "appgw_1",
+    "appgw_2"
+  ],
+  "snapshotConnections": 6818,
+  "unmatchedConnections": 0,
+  "distinctPeerTuplesByInstance": {
+    "appgw_2": 3388,
+    "appgw_1": 3430
+  },
+  "loggedVsObservedSourcePorts": {
+    "same": 6818
+  },
+  "sourcePortsObservedOverRun": {
+    "appgw_2": {
+      "count": 3393,
+      "minimum": 17468,
+      "maximum": 51180
+    },
+    "appgw_1": {
+      "count": 3434,
+      "minimum": 16002,
+      "maximum": 60992
+    }
+  }
+}

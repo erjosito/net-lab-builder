@@ -1,0 +1,35 @@
+{
+  "scenario": "public-rst-recycle",
+  "kind": "recycle",
+  "capture": {
+    "captured": 8366,
+    "received": 8366,
+    "dropped": 0
+  },
+  "mode": "rst",
+  "retired": 510,
+  "observedTeardowns": 510,
+  "newSynAfterFirstTeardownSeconds": {
+    "count": 156,
+    "minimum": 271.3319978713989,
+    "median": 275.93348348140717,
+    "maximum": 281.55078411102295
+  },
+  "acceptAfterFirstTeardownSeconds": {
+    "count": 156,
+    "minimum": 271.3348579406738,
+    "median": 275.93524861335754,
+    "maximum": 281.55381298065186
+  },
+  "replacementRequests": 162,
+  "successfulRetiredTupleReplacements": 156,
+  "eligibilityInterpretation": "First observed reuse is an upper bound, not an exact platform timer.",
+  "reuseByLoggedUpstreamTupleSeconds": {
+    "differentLoggedUpstreamTuple": {
+      "count": 156,
+      "minimum": 271.3319978713989,
+      "median": 275.93348348140717,
+      "maximum": 281.55078411102295
+    }
+  }
+}

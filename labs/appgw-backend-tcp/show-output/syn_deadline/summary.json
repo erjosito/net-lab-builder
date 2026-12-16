@@ -1,0 +1,46 @@
+{
+  "scenario": "syn_deadline",
+  "requests": 4,
+  "statuses": {
+    "200": 2,
+    "504": 1,
+    "TimeoutError": 1
+  },
+  "distinctBackendConnections": 2,
+  "maximumRequestsOnOneConnection": 1,
+  "executionCount": 0,
+  "duplicateOperations": {},
+  "observedKeepalivePacketsBySource": {},
+  "captureCounters": "tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n30 packets captured\n30 packets received by filter\n0 packets dropped by kernel",
+  "requestTimings": [
+    {
+      "status": 200,
+      "elapsed": 0.006,
+      "method": "GET",
+      "target": "/ok?op=d11bf02a197d4505b8de9e4a5ff412c0",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.007,
+      "method": "GET",
+      "target": "/ok?op=5c977831a20d4da28bab86fb29ad36b2",
+      "port": 8081
+    },
+    {
+      "status": 504,
+      "elapsed": 60.004,
+      "method": "GET",
+      "target": "/ok?op=1a650a708dcb46a780cf24b6274d6ba4",
+      "port": 8082
+    },
+    {
+      "status": "TimeoutError",
+      "elapsed": 50.05,
+      "method": "GET",
+      "target": "/ok?op=1b4a0655c478432694d5344a558176ab",
+      "port": 8081
+    }
+  ],
+  "idleEvents": []
+}

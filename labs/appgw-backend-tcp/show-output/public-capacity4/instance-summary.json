@@ -1,0 +1,43 @@
+{
+  "scenario": "public-capacity4",
+  "accessRows": 80364,
+  "observedInstances": [
+    "appgw_1",
+    "appgw_2",
+    "appgw_3",
+    "appgw_4"
+  ],
+  "snapshotConnections": 4016,
+  "unmatchedConnections": 0,
+  "distinctPeerTuplesByInstance": {
+    "appgw_4": 997,
+    "appgw_3": 1024,
+    "appgw_1": 1015,
+    "appgw_2": 980
+  },
+  "loggedVsObservedSourcePorts": {
+    "different": 4016
+  },
+  "sourcePortsObservedOverRun": {
+    "appgw_4": {
+      "count": 997,
+      "minimum": 4096,
+      "maximum": 5092
+    },
+    "appgw_3": {
+      "count": 1024,
+      "minimum": 2048,
+      "maximum": 3071
+    },
+    "appgw_1": {
+      "count": 1015,
+      "minimum": 1024,
+      "maximum": 2047
+    },
+    "appgw_2": {
+      "count": 980,
+      "minimum": 3072,
+      "maximum": 4051
+    }
+  }
+}

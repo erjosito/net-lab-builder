@@ -1,0 +1,101 @@
+{
+  "scenario": "stalls",
+  "requests": 12,
+  "statuses": {
+    "200": 11,
+    "504": 1
+  },
+  "distinctBackendConnections": 7,
+  "maximumRequestsOnOneConnection": 3,
+  "executionCount": 0,
+  "duplicateOperations": {},
+  "observedKeepalivePacketsBySource": {},
+  "captureCounters": "tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n90 packets captured\n90 packets received by filter\n0 packets dropped by kernel",
+  "requestTimings": [
+    {
+      "status": 200,
+      "elapsed": 0.006,
+      "method": "GET",
+      "target": "/ok?op=586376d175e44a7d8764e3678d72cca1",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.005,
+      "method": "GET",
+      "target": "/ok?op=f02a8989664e4e7eb6c9ea90298d3c08",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 5.007,
+      "method": "POST",
+      "target": "/delay?seconds=5&op=3fba69e75a4548dba75d2248fd753cba",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.008,
+      "method": "GET",
+      "target": "/ok?op=4cc9df370f454ba7b5f187c83b046360",
+      "port": 8080
+    },
+    {
+      "status": 504,
+      "elapsed": 20.005,
+      "method": "POST",
+      "target": "/delay?seconds=25&op=6edcc6d32de44e11b08cc1d139584b14",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.014,
+      "method": "GET",
+      "target": "/ok?op=5421b257a105469786d0110a048b9568",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 30.021,
+      "method": "POST",
+      "target": "/stream?chunks=6&interval=6&op=0f1faabd5db74b24a5bac974e84050d4",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 6.002,
+      "method": "GET",
+      "target": "/ok?op=d352265eb62545ebb8888c3d4e5a3d4d",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 5.006,
+      "method": "POST",
+      "target": "/slow-read?seconds=5&op=a9fcd338bdd549a2a6930c1b6c06c8ef",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.004,
+      "method": "GET",
+      "target": "/ok?op=26190d96363b4c2bb24196151708fb35",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.024,
+      "method": "GET",
+      "target": "/ok?op=818ec6941c9645c7b73a00787bc5f88b",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.005,
+      "method": "GET",
+      "target": "/ok?op=19704d52dc694be6b0169469ecf61018",
+      "port": 8081
+    }
+  ],
+  "idleEvents": []
+}

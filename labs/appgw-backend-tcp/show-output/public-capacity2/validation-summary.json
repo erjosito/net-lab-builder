@@ -1,0 +1,79 @@
+{
+  "frontendsWhoseBackendChanged": 2020,
+  "maximumObservedConcurrentBackendStreams": 2020,
+  "distinctTranslatedPorts": 2048,
+  "translatedPortRange": [
+    1024,
+    4095
+  ],
+  "minimumBackendAvailableKiB": 292896,
+  "maximumBackendFd": 2033,
+  "stages": [
+    {
+      "utc": "2026-12-16T17:18:13.094354+00:00",
+      "kind": "pressure-stage",
+      "target": 128,
+      "held": 128,
+      "distinctPeerTuples": 128,
+      "plateauCandidate": false,
+      "memory": {
+        "availableKiB": 281360,
+        "totalKiB": 912280,
+        "maxRssKiB": 21760
+      }
+    },
+    {
+      "utc": "2026-12-16T17:18:13.368853+00:00",
+      "kind": "pressure-stage",
+      "target": 512,
+      "held": 512,
+      "distinctPeerTuples": 512,
+      "plateauCandidate": false,
+      "memory": {
+        "availableKiB": 298764,
+        "totalKiB": 912280,
+        "maxRssKiB": 24192
+      }
+    },
+    {
+      "utc": "2026-12-16T17:18:13.704936+00:00",
+      "kind": "pressure-stage",
+      "target": 1024,
+      "held": 1024,
+      "distinctPeerTuples": 1024,
+      "plateauCandidate": false,
+      "memory": {
+        "availableKiB": 293960,
+        "totalKiB": 912280,
+        "maxRssKiB": 27392
+      }
+    },
+    {
+      "utc": "2026-12-16T17:18:13.979184+00:00",
+      "kind": "pressure-stage",
+      "target": 1536,
+      "held": 1536,
+      "distinctPeerTuples": 1536,
+      "plateauCandidate": false,
+      "memory": {
+        "availableKiB": 291320,
+        "totalKiB": 912280,
+        "maxRssKiB": 30592
+      }
+    },
+    {
+      "utc": "2026-12-16T17:19:14.284561+00:00",
+      "kind": "pressure-stage",
+      "target": 2048,
+      "held": 2020,
+      "distinctPeerTuples": 1630,
+      "plateauCandidate": true,
+      "memory": {
+        "availableKiB": 287536,
+        "totalKiB": 912280,
+        "maxRssKiB": 34432
+      }
+    }
+  ],
+  "verdict": "INCONCLUSIVE for an exact limit: held frontend sockets did not all retain their original backend"
+}
