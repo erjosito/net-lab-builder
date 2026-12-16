@@ -1,0 +1,29 @@
+{
+  "scenario": "public-rst-recycle",
+  "accessRows": 129732,
+  "observedInstances": [
+    "appgw_2",
+    "appgw_3"
+  ],
+  "snapshotConnections": 2042,
+  "unmatchedConnections": 0,
+  "distinctPeerTuplesByInstance": {
+    "appgw_2": 1018,
+    "appgw_3": 1024
+  },
+  "loggedVsObservedSourcePorts": {
+    "different": 2042
+  },
+  "sourcePortsObservedOverRun": {
+    "appgw_2": {
+      "count": 1024,
+      "minimum": 3072,
+      "maximum": 4095
+    },
+    "appgw_3": {
+      "count": 1024,
+      "minimum": 2048,
+      "maximum": 3071
+    }
+  }
+}

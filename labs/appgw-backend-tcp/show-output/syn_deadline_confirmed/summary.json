@@ -1,0 +1,52 @@
+{
+  "scenario": "syn_deadline_confirmed",
+  "requests": 5,
+  "statuses": {
+    "200": 4,
+    "504": 1
+  },
+  "distinctBackendConnections": 4,
+  "maximumRequestsOnOneConnection": 1,
+  "executionCount": 0,
+  "duplicateOperations": {},
+  "observedKeepalivePacketsBySource": {},
+  "captureCounters": "tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n44 packets captured\n44 packets received by filter\n0 packets dropped by kernel",
+  "requestTimings": [
+    {
+      "status": 200,
+      "elapsed": 0.012,
+      "method": "GET",
+      "target": "/ok?op=da069d16602c4b43b4ba89eeab98931e",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.021,
+      "method": "GET",
+      "target": "/ok?op=083645a3ac2241ecbb0eaabfa0c4785e",
+      "port": 8081
+    },
+    {
+      "status": 504,
+      "elapsed": 60.004,
+      "method": "GET",
+      "target": "/ok?op=bdbe36343ac542d2bd4a3c2373a74382",
+      "port": 8082
+    },
+    {
+      "status": 200,
+      "elapsed": 0.008,
+      "method": "GET",
+      "target": "/ok?op=30e30805c1824733904709497b722007",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.006,
+      "method": "GET",
+      "target": "/ok?op=54ae52339959428092b7995089a0759c",
+      "port": 8081
+    }
+  ],
+  "idleEvents": []
+}

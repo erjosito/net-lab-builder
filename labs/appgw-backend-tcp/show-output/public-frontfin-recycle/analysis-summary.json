@@ -1,0 +1,44 @@
+{
+  "scenario": "public-frontfin-recycle",
+  "kind": "recycle",
+  "capture": {
+    "captured": 10012,
+    "received": 10012,
+    "dropped": 0
+  },
+  "mode": "frontend-fin",
+  "retired": 508,
+  "observedTeardowns": 508,
+  "newSynAfterFirstTeardownSeconds": {
+    "count": 440,
+    "minimum": 6.04400897026062,
+    "median": 60.01439952850342,
+    "maximum": 280.5125389099121
+  },
+  "acceptAfterFirstTeardownSeconds": {
+    "count": 440,
+    "minimum": 6.046551942825317,
+    "median": 60.030590534210205,
+    "maximum": 280.530287027359
+  },
+  "replacementRequests": 455,
+  "successfulRetiredTupleReplacements": 440,
+  "eligibilityInterpretation": "First observed reuse is an upper bound, not an exact platform timer.",
+  "newSynAfterBothFinDirectionsSeconds": {
+    "count": 440,
+    "minimum": 6.035150051116943,
+    "median": 59.999544978141785,
+    "maximum": 280.49861884117126
+  },
+  "newSynWithOnlyOneFinDirectionSeenSeconds": {
+    "count": 0
+  },
+  "reuseByFirstFinSourceSeconds": {
+    "gateway": {
+      "count": 440,
+      "minimum": 6.04400897026062,
+      "median": 60.01439952850342,
+      "maximum": 280.5125389099121
+    }
+  }
+}

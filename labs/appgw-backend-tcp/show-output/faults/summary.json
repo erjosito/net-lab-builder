@@ -1,0 +1,159 @@
+{
+  "scenario": "faults",
+  "requests": 20,
+  "statuses": {
+    "200": 11,
+    "504": 4,
+    "502": 2,
+    "TimeoutError": 3
+  },
+  "distinctBackendConnections": 10,
+  "maximumRequestsOnOneConnection": 2,
+  "executionCount": 0,
+  "duplicateOperations": {},
+  "observedKeepalivePacketsBySource": {},
+  "captureCounters": "tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n160 packets captured\n160 packets received by filter\n0 packets dropped by kernel",
+  "requestTimings": [
+    {
+      "status": 200,
+      "elapsed": 0.013,
+      "method": "GET",
+      "target": "/ok?op=1503c721301347b4b7592ededc7cb1c1",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.007,
+      "method": "GET",
+      "target": "/ok?op=57c6537db668439a9cb4d840efa63dfb",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.019,
+      "method": "GET",
+      "target": "/ok?op=7c72f2b1d33342389261cb03aa26050b",
+      "port": 8080
+    },
+    {
+      "status": 504,
+      "elapsed": 20.002,
+      "method": "GET",
+      "target": "/ok?op=96d293e3ace24893ab15e954d3fdab55",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.006,
+      "method": "GET",
+      "target": "/ok?op=29a21cf92af74ab195ba23b6d76f1691",
+      "port": 8080
+    },
+    {
+      "status": 504,
+      "elapsed": 20.001,
+      "method": "GET",
+      "target": "/ok?op=143dff35235e4a1fa7c32f9ec2aeb300",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.022,
+      "method": "GET",
+      "target": "/ok?op=abb795ba322c4714b9deb59d9ea983d4",
+      "port": 8080
+    },
+    {
+      "status": 504,
+      "elapsed": 20.001,
+      "method": "GET",
+      "target": "/ok?op=b3ca464f5f304315a6e1bee179814d76",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.015,
+      "method": "GET",
+      "target": "/ok?op=655430fa37624cab942907c70399c38c",
+      "port": 8080
+    },
+    {
+      "status": 504,
+      "elapsed": 20.003,
+      "method": "GET",
+      "target": "/ok?op=4ac165f6ba6141658226d30a2452055f",
+      "port": 8080
+    },
+    {
+      "status": 502,
+      "elapsed": 0.006,
+      "method": "GET",
+      "target": "/ok?op=20497545b0ea47c78ce328ff88364804",
+      "port": 8082
+    },
+    {
+      "status": 200,
+      "elapsed": 0.005,
+      "method": "GET",
+      "target": "/ok?op=594bf94e59724d35843ad1f3c12c6c28",
+      "port": 8081
+    },
+    {
+      "status": 502,
+      "elapsed": 0.003,
+      "method": "GET",
+      "target": "/ok?op=b7bbcf5c9d074ff5b6012161eff28bda",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.004,
+      "method": "GET",
+      "target": "/ok?op=96719ae1b15c497b836a9569bcb6de7b",
+      "port": 8081
+    },
+    {
+      "status": "TimeoutError",
+      "elapsed": 50.053,
+      "method": "GET",
+      "target": "/ok?op=d48894d411644602b505445ebd9adc9f",
+      "port": 8082
+    },
+    {
+      "status": "TimeoutError",
+      "elapsed": 50.041,
+      "method": "GET",
+      "target": "/ok?op=8be578ae46704f3789af119ee80eadf5",
+      "port": 8081
+    },
+    {
+      "status": "TimeoutError",
+      "elapsed": 50.052,
+      "method": "GET",
+      "target": "/ok?op=e39c44aeb8f149deb6cb2976ea0a2908",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.007,
+      "method": "GET",
+      "target": "/ok?op=71ca62952fbb455bb966870b94947f82",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.006,
+      "method": "GET",
+      "target": "/ok?op=83e14ee2f85a47679dae10ea6fbeeca6",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.005,
+      "method": "GET",
+      "target": "/ok?op=b3660bf83caf4842b3e0205c225fd44a",
+      "port": 8081
+    }
+  ],
+  "idleEvents": []
+}

@@ -1,0 +1,147 @@
+{
+  "scenario": "idle",
+  "requests": 16,
+  "statuses": {
+    "200": 16
+  },
+  "distinctBackendConnections": 5,
+  "maximumRequestsOnOneConnection": 12,
+  "executionCount": 0,
+  "duplicateOperations": {},
+  "observedKeepalivePacketsBySource": {},
+  "captureCounters": "tcpdump: listening on eth0, link-type EN10MB (Ethernet), snapshot length 262144 bytes\n53 packets captured\n67 packets received by filter\n0 packets dropped by kernel",
+  "requestTimings": [
+    {
+      "status": 200,
+      "elapsed": 0.006,
+      "method": "GET",
+      "target": "/ok?op=e53a7fbaf62249efadededd1c78f8261",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.005,
+      "method": "GET",
+      "target": "/ok?op=3b39da47f83c4c7a8e06dc476345d9a0",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.008,
+      "method": "GET",
+      "target": "/ok?op=806fa0b50fdc45f59687a5308266fa88",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=55119ae753f0498295c7ccde78788062",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=9f76fec985f44753bc166377fd7d7ac2",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=cab15a558fe64a698d058bc2bc608d53",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=a55d67eb7d764291a7e934ac1fd4c3b1",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=db5aa072a99e4df9976951d58ba69fd1",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=6e9707930eef4bb6adcfb15a1ef0e3cd",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=9b160d13f39e42d0b7ad194f10ce8d61",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=5cf0c43cc0944c0fbedd38507ac95b39",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=e3bdff3b223642eeae8974de389f35e3",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=4f025dd8c373444790d5efcfcc9333f9",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.002,
+      "method": "GET",
+      "target": "/ok?op=2cd12cec7e56478887700aa59bab3d52",
+      "port": 8080
+    },
+    {
+      "status": 200,
+      "elapsed": 0.005,
+      "method": "GET",
+      "target": "/ok?op=49d8be7d80354263ae8d821a6cf4886d",
+      "port": 8081
+    },
+    {
+      "status": 200,
+      "elapsed": 0.025,
+      "method": "GET",
+      "target": "/ok?op=7fe4dcb932f942ff984d7c1a0aac17ce",
+      "port": 8081
+    }
+  ],
+  "idleEvents": [
+    {
+      "utc": "2026-12-16T13:44:19.784578+00:00",
+      "event": "idle-start",
+      "seeded": [
+        "de414157a53e43929a92c201dee69cb2"
+      ],
+      "maximum_seconds": 900
+    },
+    {
+      "utc": "2026-12-16T13:45:19.839087+00:00",
+      "event": "all-seeded-closed",
+      "elapsed": 60.054480755999975
+    },
+    {
+      "utc": "2026-12-16T13:45:49.856571+00:00",
+      "event": "idle-end",
+      "elapsed": 90.07196127899988
+    }
+  ]
+}

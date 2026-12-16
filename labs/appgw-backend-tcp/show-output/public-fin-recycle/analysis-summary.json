@@ -1,0 +1,58 @@
+{
+  "scenario": "public-fin-recycle",
+  "kind": "recycle",
+  "capture": {
+    "captured": 8492,
+    "received": 8492,
+    "dropped": 0
+  },
+  "mode": "fin",
+  "retired": 508,
+  "observedTeardowns": 508,
+  "newSynAfterFirstTeardownSeconds": {
+    "count": 60,
+    "minimum": 5.594214916229248,
+    "median": 259.7982009649277,
+    "maximum": 259.90097403526306
+  },
+  "acceptAfterFirstTeardownSeconds": {
+    "count": 60,
+    "minimum": 5.597463846206665,
+    "median": 259.80418050289154,
+    "maximum": 259.90309619903564
+  },
+  "replacementRequests": 74,
+  "successfulRetiredTupleReplacements": 60,
+  "eligibilityInterpretation": "First observed reuse is an upper bound, not an exact platform timer.",
+  "newSynAfterBothFinDirectionsSeconds": {
+    "count": 60,
+    "minimum": 5.594214916229248,
+    "median": 259.79814291000366,
+    "maximum": 259.9009139537811
+  },
+  "newSynWithOnlyOneFinDirectionSeenSeconds": {
+    "count": 0
+  },
+  "reuseByFirstFinSourceSeconds": {
+    "gateway": {
+      "count": 4,
+      "minimum": 5.594243049621582,
+      "median": 6.1669230461120605,
+      "maximum": 7.868043899536133
+    },
+    "backend": {
+      "count": 56,
+      "minimum": 255.8074209690094,
+      "median": 259.7995170354843,
+      "maximum": 259.90097403526306
+    }
+  },
+  "reuseByLoggedUpstreamTupleSeconds": {
+    "differentLoggedUpstreamTuple": {
+      "count": 60,
+      "minimum": 5.594214916229248,
+      "median": 259.7982009649277,
+      "maximum": 259.90097403526306
+    }
+  }
+}
